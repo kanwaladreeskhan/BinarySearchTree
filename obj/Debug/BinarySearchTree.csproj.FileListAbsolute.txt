@@ -1,0 +1,7 @@
+C:\Users\FC Technologies\Documents\Visual Studio 2022\BinarySearchTree\BinarySearchTree\bin\Debug\BinarySearchTree.exe.config
+C:\Users\FC Technologies\Documents\Visual Studio 2022\BinarySearchTree\BinarySearchTree\bin\Debug\BinarySearchTree.exe
+C:\Users\FC Technologies\Documents\Visual Studio 2022\BinarySearchTree\BinarySearchTree\bin\Debug\BinarySearchTree.pdb
+C:\Users\FC Technologies\Documents\Visual Studio 2022\BinarySearchTree\BinarySearchTree\obj\Debug\BinarySearchTree.csproj.AssemblyReference.cache
+C:\Users\FC Technologies\Documents\Visual Studio 2022\BinarySearchTree\BinarySearchTree\obj\Debug\BinarySearchTree.csproj.CoreCompileInputs.cache
+C:\Users\FC Technologies\Documents\Visual Studio 2022\BinarySearchTree\BinarySearchTree\obj\Debug\BinarySearchTree.exe
+C:\Users\FC Technologies\Documents\Visual Studio 2022\BinarySearchTree\BinarySearchTree\obj\Debug\BinarySearchTree.pdb
